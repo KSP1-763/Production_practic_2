@@ -1,0 +1,141 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\1\\Desktop\\\u041F\u0420\u041E\u0418\u0417\u0412\u041E\u0414\u0421\u0422\u0412\u0415\u041D\u041D\u0410\u042F \u041F\u0420\u0410\u041A\u0422\u0418\u041A\u0410\\\u0420\u0430\u0431\u043E\u0442\u0430\\FOR_PRODUCTION_PRACTICE\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4842A115-67C1-4D21-A4D4-D52EAF2B2F14}|FOR_PRODUCTION_PRACTICE\\FOR_PRODUCTION_PRACTICE.csproj|c:\\users\\1\\desktop\\\u043F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0441\u0442\u0432\u0435\u043D\u043D\u0430\u044F \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0440\u0430\u0431\u043E\u0442\u0430\\for_production_practice\\for_production_practice\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4842A115-67C1-4D21-A4D4-D52EAF2B2F14}|FOR_PRODUCTION_PRACTICE\\FOR_PRODUCTION_PRACTICE.csproj|solutionrelative:for_production_practice\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4842A115-67C1-4D21-A4D4-D52EAF2B2F14}|FOR_PRODUCTION_PRACTICE\\FOR_PRODUCTION_PRACTICE.csproj|C:\\Users\\1\\Desktop\\\u041F\u0420\u041E\u0418\u0417\u0412\u041E\u0414\u0421\u0422\u0412\u0415\u041D\u041D\u0410\u042F \u041F\u0420\u0410\u041A\u0422\u0418\u041A\u0410\\\u0420\u0430\u0431\u043E\u0442\u0430\\FOR_PRODUCTION_PRACTICE\\for_production_practice\\windows\\userwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4842A115-67C1-4D21-A4D4-D52EAF2B2F14}|FOR_PRODUCTION_PRACTICE\\FOR_PRODUCTION_PRACTICE.csproj|solutionrelative:for_production_practice\\windows\\userwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4842A115-67C1-4D21-A4D4-D52EAF2B2F14}|FOR_PRODUCTION_PRACTICE\\FOR_PRODUCTION_PRACTICE.csproj|C:\\Users\\1\\Desktop\\\u041F\u0420\u041E\u0418\u0417\u0412\u041E\u0414\u0421\u0422\u0412\u0415\u041D\u041D\u0410\u042F \u041F\u0420\u0410\u041A\u0422\u0418\u041A\u0410\\\u0420\u0430\u0431\u043E\u0442\u0430\\FOR_PRODUCTION_PRACTICE\\for_production_practice\\windows\\administrator.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4842A115-67C1-4D21-A4D4-D52EAF2B2F14}|FOR_PRODUCTION_PRACTICE\\FOR_PRODUCTION_PRACTICE.csproj|solutionrelative:for_production_practice\\windows\\administrator.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4842A115-67C1-4D21-A4D4-D52EAF2B2F14}|FOR_PRODUCTION_PRACTICE\\FOR_PRODUCTION_PRACTICE.csproj|C:\\Users\\1\\Desktop\\\u041F\u0420\u041E\u0418\u0417\u0412\u041E\u0414\u0421\u0422\u0412\u0415\u041D\u041D\u0410\u042F \u041F\u0420\u0410\u041A\u0422\u0418\u041A\u0410\\\u0420\u0430\u0431\u043E\u0442\u0430\\FOR_PRODUCTION_PRACTICE\\for_production_practice\\windows\\changestatus.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4842A115-67C1-4D21-A4D4-D52EAF2B2F14}|FOR_PRODUCTION_PRACTICE\\FOR_PRODUCTION_PRACTICE.csproj|solutionrelative:for_production_practice\\windows\\changestatus.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4842A115-67C1-4D21-A4D4-D52EAF2B2F14}|FOR_PRODUCTION_PRACTICE\\FOR_PRODUCTION_PRACTICE.csproj|C:\\Users\\1\\Desktop\\\u041F\u0420\u041E\u0418\u0417\u0412\u041E\u0414\u0421\u0422\u0412\u0415\u041D\u041D\u0410\u042F \u041F\u0420\u0410\u041A\u0422\u0418\u041A\u0410\\\u0420\u0430\u0431\u043E\u0442\u0430\\FOR_PRODUCTION_PRACTICE\\for_production_practice\\windows\\chiefwindows.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4842A115-67C1-4D21-A4D4-D52EAF2B2F14}|FOR_PRODUCTION_PRACTICE\\FOR_PRODUCTION_PRACTICE.csproj|solutionrelative:for_production_practice\\windows\\chiefwindows.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4842A115-67C1-4D21-A4D4-D52EAF2B2F14}|FOR_PRODUCTION_PRACTICE\\FOR_PRODUCTION_PRACTICE.csproj|C:\\Users\\1\\Desktop\\\u041F\u0420\u041E\u0418\u0417\u0412\u041E\u0414\u0421\u0422\u0412\u0415\u041D\u041D\u0410\u042F \u041F\u0420\u0410\u041A\u0422\u0418\u041A\u0410\\\u0420\u0430\u0431\u043E\u0442\u0430\\FOR_PRODUCTION_PRACTICE\\for_production_practice\\windows\\createrequest.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4842A115-67C1-4D21-A4D4-D52EAF2B2F14}|FOR_PRODUCTION_PRACTICE\\FOR_PRODUCTION_PRACTICE.csproj|solutionrelative:for_production_practice\\windows\\createrequest.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4842A115-67C1-4D21-A4D4-D52EAF2B2F14}|FOR_PRODUCTION_PRACTICE\\FOR_PRODUCTION_PRACTICE.csproj|C:\\Users\\1\\Desktop\\\u041F\u0420\u041E\u0418\u0417\u0412\u041E\u0414\u0421\u0422\u0412\u0415\u041D\u041D\u0410\u042F \u041F\u0420\u0410\u041A\u0422\u0418\u041A\u0410\\\u0420\u0430\u0431\u043E\u0442\u0430\\FOR_PRODUCTION_PRACTICE\\for_production_practice\\windows\\engineer.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4842A115-67C1-4D21-A4D4-D52EAF2B2F14}|FOR_PRODUCTION_PRACTICE\\FOR_PRODUCTION_PRACTICE.csproj|solutionrelative:for_production_practice\\windows\\engineer.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4842A115-67C1-4D21-A4D4-D52EAF2B2F14}|FOR_PRODUCTION_PRACTICE\\FOR_PRODUCTION_PRACTICE.csproj|C:\\Users\\1\\Desktop\\\u041F\u0420\u041E\u0418\u0417\u0412\u041E\u0414\u0421\u0422\u0412\u0415\u041D\u041D\u0410\u042F \u041F\u0420\u0410\u041A\u0422\u0418\u041A\u0410\\\u0420\u0430\u0431\u043E\u0442\u0430\\FOR_PRODUCTION_PRACTICE\\for_production_practice\\windows\\registerwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4842A115-67C1-4D21-A4D4-D52EAF2B2F14}|FOR_PRODUCTION_PRACTICE\\FOR_PRODUCTION_PRACTICE.csproj|solutionrelative:for_production_practice\\windows\\registerwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\1\\Desktop\\\u041F\u0420\u041E\u0418\u0417\u0412\u041E\u0414\u0421\u0422\u0412\u0415\u041D\u041D\u0410\u042F \u041F\u0420\u0410\u041A\u0422\u0418\u041A\u0410\\\u0420\u0430\u0431\u043E\u0442\u0430\\FOR_PRODUCTION_PRACTICE\\FOR_PRODUCTION_PRACTICE\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "FOR_PRODUCTION_PRACTICE\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\1\\Desktop\\\u041F\u0420\u041E\u0418\u0417\u0412\u041E\u0414\u0421\u0422\u0412\u0415\u041D\u041D\u0410\u042F \u041F\u0420\u0410\u041A\u0422\u0418\u041A\u0410\\\u0420\u0430\u0431\u043E\u0442\u0430\\FOR_PRODUCTION_PRACTICE\\FOR_PRODUCTION_PRACTICE\\MainWindow.xaml",
+              "RelativeToolTip": "FOR_PRODUCTION_PRACTICE\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-25T09:40:49.082Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UserWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\1\\Desktop\\\u041F\u0420\u041E\u0418\u0417\u0412\u041E\u0414\u0421\u0422\u0412\u0415\u041D\u041D\u0410\u042F \u041F\u0420\u0410\u041A\u0422\u0418\u041A\u0410\\\u0420\u0430\u0431\u043E\u0442\u0430\\FOR_PRODUCTION_PRACTICE\\FOR_PRODUCTION_PRACTICE\\Windows\\UserWindow.xaml",
+              "RelativeDocumentMoniker": "FOR_PRODUCTION_PRACTICE\\Windows\\UserWindow.xaml",
+              "ToolTip": "C:\\Users\\1\\Desktop\\\u041F\u0420\u041E\u0418\u0417\u0412\u041E\u0414\u0421\u0422\u0412\u0415\u041D\u041D\u0410\u042F \u041F\u0420\u0410\u041A\u0422\u0418\u041A\u0410\\\u0420\u0430\u0431\u043E\u0442\u0430\\FOR_PRODUCTION_PRACTICE\\FOR_PRODUCTION_PRACTICE\\Windows\\UserWindow.xaml",
+              "RelativeToolTip": "FOR_PRODUCTION_PRACTICE\\Windows\\UserWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-25T09:40:46.871Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RegisterWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\1\\Desktop\\\u041F\u0420\u041E\u0418\u0417\u0412\u041E\u0414\u0421\u0422\u0412\u0415\u041D\u041D\u0410\u042F \u041F\u0420\u0410\u041A\u0422\u0418\u041A\u0410\\\u0420\u0430\u0431\u043E\u0442\u0430\\FOR_PRODUCTION_PRACTICE\\FOR_PRODUCTION_PRACTICE\\Windows\\RegisterWindow.xaml",
+              "RelativeDocumentMoniker": "FOR_PRODUCTION_PRACTICE\\Windows\\RegisterWindow.xaml",
+              "ToolTip": "C:\\Users\\1\\Desktop\\\u041F\u0420\u041E\u0418\u0417\u0412\u041E\u0414\u0421\u0422\u0412\u0415\u041D\u041D\u0410\u042F \u041F\u0420\u0410\u041A\u0422\u0418\u041A\u0410\\\u0420\u0430\u0431\u043E\u0442\u0430\\FOR_PRODUCTION_PRACTICE\\FOR_PRODUCTION_PRACTICE\\Windows\\RegisterWindow.xaml",
+              "RelativeToolTip": "FOR_PRODUCTION_PRACTICE\\Windows\\RegisterWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-25T09:40:45.467Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Engineer.xaml",
+              "DocumentMoniker": "C:\\Users\\1\\Desktop\\\u041F\u0420\u041E\u0418\u0417\u0412\u041E\u0414\u0421\u0422\u0412\u0415\u041D\u041D\u0410\u042F \u041F\u0420\u0410\u041A\u0422\u0418\u041A\u0410\\\u0420\u0430\u0431\u043E\u0442\u0430\\FOR_PRODUCTION_PRACTICE\\FOR_PRODUCTION_PRACTICE\\Windows\\Engineer.xaml",
+              "RelativeDocumentMoniker": "FOR_PRODUCTION_PRACTICE\\Windows\\Engineer.xaml",
+              "ToolTip": "C:\\Users\\1\\Desktop\\\u041F\u0420\u041E\u0418\u0417\u0412\u041E\u0414\u0421\u0422\u0412\u0415\u041D\u041D\u0410\u042F \u041F\u0420\u0410\u041A\u0422\u0418\u041A\u0410\\\u0420\u0430\u0431\u043E\u0442\u0430\\FOR_PRODUCTION_PRACTICE\\FOR_PRODUCTION_PRACTICE\\Windows\\Engineer.xaml",
+              "RelativeToolTip": "FOR_PRODUCTION_PRACTICE\\Windows\\Engineer.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-25T09:40:43.253Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CreateRequest.xaml",
+              "DocumentMoniker": "C:\\Users\\1\\Desktop\\\u041F\u0420\u041E\u0418\u0417\u0412\u041E\u0414\u0421\u0422\u0412\u0415\u041D\u041D\u0410\u042F \u041F\u0420\u0410\u041A\u0422\u0418\u041A\u0410\\\u0420\u0430\u0431\u043E\u0442\u0430\\FOR_PRODUCTION_PRACTICE\\FOR_PRODUCTION_PRACTICE\\Windows\\CreateRequest.xaml",
+              "RelativeDocumentMoniker": "FOR_PRODUCTION_PRACTICE\\Windows\\CreateRequest.xaml",
+              "ToolTip": "C:\\Users\\1\\Desktop\\\u041F\u0420\u041E\u0418\u0417\u0412\u041E\u0414\u0421\u0422\u0412\u0415\u041D\u041D\u0410\u042F \u041F\u0420\u0410\u041A\u0422\u0418\u041A\u0410\\\u0420\u0430\u0431\u043E\u0442\u0430\\FOR_PRODUCTION_PRACTICE\\FOR_PRODUCTION_PRACTICE\\Windows\\CreateRequest.xaml",
+              "RelativeToolTip": "FOR_PRODUCTION_PRACTICE\\Windows\\CreateRequest.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-25T09:40:42.085Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ChiefWindows.xaml",
+              "DocumentMoniker": "C:\\Users\\1\\Desktop\\\u041F\u0420\u041E\u0418\u0417\u0412\u041E\u0414\u0421\u0422\u0412\u0415\u041D\u041D\u0410\u042F \u041F\u0420\u0410\u041A\u0422\u0418\u041A\u0410\\\u0420\u0430\u0431\u043E\u0442\u0430\\FOR_PRODUCTION_PRACTICE\\FOR_PRODUCTION_PRACTICE\\Windows\\ChiefWindows.xaml",
+              "RelativeDocumentMoniker": "FOR_PRODUCTION_PRACTICE\\Windows\\ChiefWindows.xaml",
+              "ToolTip": "C:\\Users\\1\\Desktop\\\u041F\u0420\u041E\u0418\u0417\u0412\u041E\u0414\u0421\u0422\u0412\u0415\u041D\u041D\u0410\u042F \u041F\u0420\u0410\u041A\u0422\u0418\u041A\u0410\\\u0420\u0430\u0431\u043E\u0442\u0430\\FOR_PRODUCTION_PRACTICE\\FOR_PRODUCTION_PRACTICE\\Windows\\ChiefWindows.xaml",
+              "RelativeToolTip": "FOR_PRODUCTION_PRACTICE\\Windows\\ChiefWindows.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-25T09:40:40.926Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ChangeStatus.xaml",
+              "DocumentMoniker": "C:\\Users\\1\\Desktop\\\u041F\u0420\u041E\u0418\u0417\u0412\u041E\u0414\u0421\u0422\u0412\u0415\u041D\u041D\u0410\u042F \u041F\u0420\u0410\u041A\u0422\u0418\u041A\u0410\\\u0420\u0430\u0431\u043E\u0442\u0430\\FOR_PRODUCTION_PRACTICE\\FOR_PRODUCTION_PRACTICE\\Windows\\ChangeStatus.xaml",
+              "RelativeDocumentMoniker": "FOR_PRODUCTION_PRACTICE\\Windows\\ChangeStatus.xaml",
+              "ToolTip": "C:\\Users\\1\\Desktop\\\u041F\u0420\u041E\u0418\u0417\u0412\u041E\u0414\u0421\u0422\u0412\u0415\u041D\u041D\u0410\u042F \u041F\u0420\u0410\u041A\u0422\u0418\u041A\u0410\\\u0420\u0430\u0431\u043E\u0442\u0430\\FOR_PRODUCTION_PRACTICE\\FOR_PRODUCTION_PRACTICE\\Windows\\ChangeStatus.xaml",
+              "RelativeToolTip": "FOR_PRODUCTION_PRACTICE\\Windows\\ChangeStatus.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-25T09:40:35.635Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Administrator.xaml",
+              "DocumentMoniker": "C:\\Users\\1\\Desktop\\\u041F\u0420\u041E\u0418\u0417\u0412\u041E\u0414\u0421\u0422\u0412\u0415\u041D\u041D\u0410\u042F \u041F\u0420\u0410\u041A\u0422\u0418\u041A\u0410\\\u0420\u0430\u0431\u043E\u0442\u0430\\FOR_PRODUCTION_PRACTICE\\FOR_PRODUCTION_PRACTICE\\Windows\\Administrator.xaml",
+              "RelativeDocumentMoniker": "FOR_PRODUCTION_PRACTICE\\Windows\\Administrator.xaml",
+              "ToolTip": "C:\\Users\\1\\Desktop\\\u041F\u0420\u041E\u0418\u0417\u0412\u041E\u0414\u0421\u0422\u0412\u0415\u041D\u041D\u0410\u042F \u041F\u0420\u0410\u041A\u0422\u0418\u041A\u0410\\\u0420\u0430\u0431\u043E\u0442\u0430\\FOR_PRODUCTION_PRACTICE\\FOR_PRODUCTION_PRACTICE\\Windows\\Administrator.xaml",
+              "RelativeToolTip": "FOR_PRODUCTION_PRACTICE\\Windows\\Administrator.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-25T09:40:34.439Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

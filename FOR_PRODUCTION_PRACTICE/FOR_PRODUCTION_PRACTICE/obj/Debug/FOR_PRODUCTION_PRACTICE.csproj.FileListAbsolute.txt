@@ -1,0 +1,64 @@
+C:\Users\1\Desktop\Practic_8\FOR_PRODUCTION_PRACTICE\FOR_PRODUCTION_PRACTICE\bin\Debug\FOR_PRODUCTION_PRACTICE.exe.config
+C:\Users\1\Desktop\Practic_8\FOR_PRODUCTION_PRACTICE\FOR_PRODUCTION_PRACTICE\bin\Debug\FOR_PRODUCTION_PRACTICE.exe
+C:\Users\1\Desktop\Practic_8\FOR_PRODUCTION_PRACTICE\FOR_PRODUCTION_PRACTICE\bin\Debug\FOR_PRODUCTION_PRACTICE.pdb
+C:\Users\1\Desktop\Practic_8\FOR_PRODUCTION_PRACTICE\FOR_PRODUCTION_PRACTICE\obj\Debug\FOR_PRODUCTION_PRACTICE.csproj.AssemblyReference.cache
+C:\Users\1\Desktop\Practic_8\FOR_PRODUCTION_PRACTICE\FOR_PRODUCTION_PRACTICE\obj\Debug\MainWindow.g.cs
+C:\Users\1\Desktop\Practic_8\FOR_PRODUCTION_PRACTICE\FOR_PRODUCTION_PRACTICE\obj\Debug\App.g.cs
+C:\Users\1\Desktop\Practic_8\FOR_PRODUCTION_PRACTICE\FOR_PRODUCTION_PRACTICE\obj\Debug\FOR_PRODUCTION_PRACTICE_MarkupCompile.cache
+C:\Users\1\Desktop\Practic_8\FOR_PRODUCTION_PRACTICE\FOR_PRODUCTION_PRACTICE\obj\Debug\FOR_PRODUCTION_PRACTICE_MarkupCompile.lref
+C:\Users\1\Desktop\Practic_8\FOR_PRODUCTION_PRACTICE\FOR_PRODUCTION_PRACTICE\obj\Debug\MainWindow.baml
+C:\Users\1\Desktop\Practic_8\FOR_PRODUCTION_PRACTICE\FOR_PRODUCTION_PRACTICE\obj\Debug\FOR_PRODUCTION_PRACTICE.g.resources
+C:\Users\1\Desktop\Practic_8\FOR_PRODUCTION_PRACTICE\FOR_PRODUCTION_PRACTICE\obj\Debug\FOR_PRODUCTION_PRACTICE.Properties.Resources.resources
+C:\Users\1\Desktop\Practic_8\FOR_PRODUCTION_PRACTICE\FOR_PRODUCTION_PRACTICE\obj\Debug\FOR_PRODUCTION_PRACTICE.csproj.GenerateResource.cache
+C:\Users\1\Desktop\Practic_8\FOR_PRODUCTION_PRACTICE\FOR_PRODUCTION_PRACTICE\obj\Debug\FOR_PRODUCTION_PRACTICE.csproj.CoreCompileInputs.cache
+C:\Users\1\Desktop\Practic_8\FOR_PRODUCTION_PRACTICE\FOR_PRODUCTION_PRACTICE\obj\Debug\FOR_PRODUCTION_PRACTICE.exe
+C:\Users\1\Desktop\Practic_8\FOR_PRODUCTION_PRACTICE\FOR_PRODUCTION_PRACTICE\obj\Debug\FOR_PRODUCTION_PRACTICE.pdb
+C:\Users\1\Desktop\Practic_8\FOR_PRODUCTION_PRACTICE\FOR_PRODUCTION_PRACTICE\bin\Debug\Nemiro.Data.dll
+C:\Users\1\Desktop\Practic_8\FOR_PRODUCTION_PRACTICE\FOR_PRODUCTION_PRACTICE\bin\Debug\Nemiro.Data.xml
+C:\Users\1\Desktop\Practic_8\FOR_PRODUCTION_PRACTICE\FOR_PRODUCTION_PRACTICE\obj\Debug\FOR_PROD.76C9D2F6.Up2Date
+C:\Users\1\Desktop\Practic_8\FOR_PRODUCTION_PRACTICE\FOR_PRODUCTION_PRACTICE\obj\Debug\Windows\ChangeStatus.g.cs
+C:\Users\1\Desktop\Practic_8\FOR_PRODUCTION_PRACTICE\FOR_PRODUCTION_PRACTICE\obj\Debug\Windows\ChangeStatus.baml
+C:\Users\1\Desktop\Practic_8\FOR_PRODUCTION_PRACTICE\FOR_PRODUCTION_PRACTICE\obj\Debug\Windows\Administrator.g.cs
+C:\Users\1\Desktop\Practic_8\FOR_PRODUCTION_PRACTICE\FOR_PRODUCTION_PRACTICE\obj\Debug\Windows\CreateRequest.g.cs
+C:\Users\1\Desktop\Practic_8\FOR_PRODUCTION_PRACTICE\FOR_PRODUCTION_PRACTICE\obj\Debug\Windows\Engineer.g.cs
+C:\Users\1\Desktop\Practic_8\FOR_PRODUCTION_PRACTICE\FOR_PRODUCTION_PRACTICE\obj\Debug\Windows\Administrator.baml
+C:\Users\1\Desktop\Practic_8\FOR_PRODUCTION_PRACTICE\FOR_PRODUCTION_PRACTICE\obj\Debug\Windows\CreateRequest.baml
+C:\Users\1\Desktop\Practic_8\FOR_PRODUCTION_PRACTICE\FOR_PRODUCTION_PRACTICE\obj\Debug\Windows\Engineer.baml
+C:\Users\1\Desktop\Practic_8\FOR_PRODUCTION_PRACTICE\FOR_PRODUCTION_PRACTICE\obj\Debug\Windows\UserWindow.g.cs
+C:\Users\1\Desktop\Practic_8\FOR_PRODUCTION_PRACTICE\FOR_PRODUCTION_PRACTICE\obj\Debug\Windows\UserWindow.baml
+C:\Users\1\Desktop\Practic_8\FOR_PRODUCTION_PRACTICE\FOR_PRODUCTION_PRACTICE\obj\Debug\Windows\ChiefWindows.g.cs
+C:\Users\1\Desktop\Practic_8\FOR_PRODUCTION_PRACTICE\FOR_PRODUCTION_PRACTICE\obj\Debug\Windows\ChiefWindows.baml
+C:\Users\1\Desktop\Practic_8\FOR_PRODUCTION_PRACTICE\FOR_PRODUCTION_PRACTICE\obj\Debug\Windows\RegisterWindow.g.cs
+C:\Users\1\Desktop\Practic_8\FOR_PRODUCTION_PRACTICE\FOR_PRODUCTION_PRACTICE\obj\Debug\Windows\RegisterWindow.baml
+C:\Users\1\Desktop\ПРОИЗВОДСТВЕННАЯ ПРАКТИКА\Работа\FOR_PRODUCTION_PRACTICE\FOR_PRODUCTION_PRACTICE\bin\Debug\FOR_PRODUCTION_PRACTICE.exe.config
+C:\Users\1\Desktop\ПРОИЗВОДСТВЕННАЯ ПРАКТИКА\Работа\FOR_PRODUCTION_PRACTICE\FOR_PRODUCTION_PRACTICE\bin\Debug\FOR_PRODUCTION_PRACTICE.exe
+C:\Users\1\Desktop\ПРОИЗВОДСТВЕННАЯ ПРАКТИКА\Работа\FOR_PRODUCTION_PRACTICE\FOR_PRODUCTION_PRACTICE\bin\Debug\FOR_PRODUCTION_PRACTICE.pdb
+C:\Users\1\Desktop\ПРОИЗВОДСТВЕННАЯ ПРАКТИКА\Работа\FOR_PRODUCTION_PRACTICE\FOR_PRODUCTION_PRACTICE\bin\Debug\Nemiro.Data.dll
+C:\Users\1\Desktop\ПРОИЗВОДСТВЕННАЯ ПРАКТИКА\Работа\FOR_PRODUCTION_PRACTICE\FOR_PRODUCTION_PRACTICE\bin\Debug\Nemiro.Data.xml
+C:\Users\1\Desktop\ПРОИЗВОДСТВЕННАЯ ПРАКТИКА\Работа\FOR_PRODUCTION_PRACTICE\FOR_PRODUCTION_PRACTICE\obj\Debug\FOR_PRODUCTION_PRACTICE.csproj.AssemblyReference.cache
+C:\Users\1\Desktop\ПРОИЗВОДСТВЕННАЯ ПРАКТИКА\Работа\FOR_PRODUCTION_PRACTICE\FOR_PRODUCTION_PRACTICE\obj\Debug\MainWindow.g.cs
+C:\Users\1\Desktop\ПРОИЗВОДСТВЕННАЯ ПРАКТИКА\Работа\FOR_PRODUCTION_PRACTICE\FOR_PRODUCTION_PRACTICE\obj\Debug\Windows\Administrator.g.cs
+C:\Users\1\Desktop\ПРОИЗВОДСТВЕННАЯ ПРАКТИКА\Работа\FOR_PRODUCTION_PRACTICE\FOR_PRODUCTION_PRACTICE\obj\Debug\Windows\ChangeStatus.g.cs
+C:\Users\1\Desktop\ПРОИЗВОДСТВЕННАЯ ПРАКТИКА\Работа\FOR_PRODUCTION_PRACTICE\FOR_PRODUCTION_PRACTICE\obj\Debug\Windows\ChiefWindows.g.cs
+C:\Users\1\Desktop\ПРОИЗВОДСТВЕННАЯ ПРАКТИКА\Работа\FOR_PRODUCTION_PRACTICE\FOR_PRODUCTION_PRACTICE\obj\Debug\Windows\CreateRequest.g.cs
+C:\Users\1\Desktop\ПРОИЗВОДСТВЕННАЯ ПРАКТИКА\Работа\FOR_PRODUCTION_PRACTICE\FOR_PRODUCTION_PRACTICE\obj\Debug\Windows\Engineer.g.cs
+C:\Users\1\Desktop\ПРОИЗВОДСТВЕННАЯ ПРАКТИКА\Работа\FOR_PRODUCTION_PRACTICE\FOR_PRODUCTION_PRACTICE\obj\Debug\Windows\RegisterWindow.g.cs
+C:\Users\1\Desktop\ПРОИЗВОДСТВЕННАЯ ПРАКТИКА\Работа\FOR_PRODUCTION_PRACTICE\FOR_PRODUCTION_PRACTICE\obj\Debug\Windows\UserWindow.g.cs
+C:\Users\1\Desktop\ПРОИЗВОДСТВЕННАЯ ПРАКТИКА\Работа\FOR_PRODUCTION_PRACTICE\FOR_PRODUCTION_PRACTICE\obj\Debug\App.g.cs
+C:\Users\1\Desktop\ПРОИЗВОДСТВЕННАЯ ПРАКТИКА\Работа\FOR_PRODUCTION_PRACTICE\FOR_PRODUCTION_PRACTICE\obj\Debug\FOR_PRODUCTION_PRACTICE_MarkupCompile.cache
+C:\Users\1\Desktop\ПРОИЗВОДСТВЕННАЯ ПРАКТИКА\Работа\FOR_PRODUCTION_PRACTICE\FOR_PRODUCTION_PRACTICE\obj\Debug\FOR_PRODUCTION_PRACTICE_MarkupCompile.lref
+C:\Users\1\Desktop\ПРОИЗВОДСТВЕННАЯ ПРАКТИКА\Работа\FOR_PRODUCTION_PRACTICE\FOR_PRODUCTION_PRACTICE\obj\Debug\MainWindow.baml
+C:\Users\1\Desktop\ПРОИЗВОДСТВЕННАЯ ПРАКТИКА\Работа\FOR_PRODUCTION_PRACTICE\FOR_PRODUCTION_PRACTICE\obj\Debug\Windows\Administrator.baml
+C:\Users\1\Desktop\ПРОИЗВОДСТВЕННАЯ ПРАКТИКА\Работа\FOR_PRODUCTION_PRACTICE\FOR_PRODUCTION_PRACTICE\obj\Debug\Windows\ChangeStatus.baml
+C:\Users\1\Desktop\ПРОИЗВОДСТВЕННАЯ ПРАКТИКА\Работа\FOR_PRODUCTION_PRACTICE\FOR_PRODUCTION_PRACTICE\obj\Debug\Windows\ChiefWindows.baml
+C:\Users\1\Desktop\ПРОИЗВОДСТВЕННАЯ ПРАКТИКА\Работа\FOR_PRODUCTION_PRACTICE\FOR_PRODUCTION_PRACTICE\obj\Debug\Windows\CreateRequest.baml
+C:\Users\1\Desktop\ПРОИЗВОДСТВЕННАЯ ПРАКТИКА\Работа\FOR_PRODUCTION_PRACTICE\FOR_PRODUCTION_PRACTICE\obj\Debug\Windows\Engineer.baml
+C:\Users\1\Desktop\ПРОИЗВОДСТВЕННАЯ ПРАКТИКА\Работа\FOR_PRODUCTION_PRACTICE\FOR_PRODUCTION_PRACTICE\obj\Debug\Windows\RegisterWindow.baml
+C:\Users\1\Desktop\ПРОИЗВОДСТВЕННАЯ ПРАКТИКА\Работа\FOR_PRODUCTION_PRACTICE\FOR_PRODUCTION_PRACTICE\obj\Debug\Windows\UserWindow.baml
+C:\Users\1\Desktop\ПРОИЗВОДСТВЕННАЯ ПРАКТИКА\Работа\FOR_PRODUCTION_PRACTICE\FOR_PRODUCTION_PRACTICE\obj\Debug\FOR_PRODUCTION_PRACTICE.g.resources
+C:\Users\1\Desktop\ПРОИЗВОДСТВЕННАЯ ПРАКТИКА\Работа\FOR_PRODUCTION_PRACTICE\FOR_PRODUCTION_PRACTICE\obj\Debug\FOR_PRODUCTION_PRACTICE.Properties.Resources.resources
+C:\Users\1\Desktop\ПРОИЗВОДСТВЕННАЯ ПРАКТИКА\Работа\FOR_PRODUCTION_PRACTICE\FOR_PRODUCTION_PRACTICE\obj\Debug\FOR_PRODUCTION_PRACTICE.csproj.GenerateResource.cache
+C:\Users\1\Desktop\ПРОИЗВОДСТВЕННАЯ ПРАКТИКА\Работа\FOR_PRODUCTION_PRACTICE\FOR_PRODUCTION_PRACTICE\obj\Debug\FOR_PRODUCTION_PRACTICE.csproj.CoreCompileInputs.cache
+C:\Users\1\Desktop\ПРОИЗВОДСТВЕННАЯ ПРАКТИКА\Работа\FOR_PRODUCTION_PRACTICE\FOR_PRODUCTION_PRACTICE\obj\Debug\FOR_PROD.76C9D2F6.Up2Date
+C:\Users\1\Desktop\ПРОИЗВОДСТВЕННАЯ ПРАКТИКА\Работа\FOR_PRODUCTION_PRACTICE\FOR_PRODUCTION_PRACTICE\obj\Debug\FOR_PRODUCTION_PRACTICE.exe
+C:\Users\1\Desktop\ПРОИЗВОДСТВЕННАЯ ПРАКТИКА\Работа\FOR_PRODUCTION_PRACTICE\FOR_PRODUCTION_PRACTICE\obj\Debug\FOR_PRODUCTION_PRACTICE.pdb
